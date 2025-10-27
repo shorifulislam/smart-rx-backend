@@ -1,0 +1,13 @@
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\bin\Debug\net8.0\PMSBackend.Domain.deps.json
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\bin\Debug\net8.0\PMSBackend.Domain.dll
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\bin\Debug\net8.0\PMSBackend.Domain.pdb
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\obj\Debug\net8.0\PMSBackend.Domain.csproj.AssemblyReference.cache
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\obj\Debug\net8.0\PMSBackend.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\obj\Debug\net8.0\PMSBackend.Domain.AssemblyInfoInputs.cache
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\obj\Debug\net8.0\PMSBackend.Domain.AssemblyInfo.cs
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\obj\Debug\net8.0\PMSBackend.Domain.csproj.CoreCompileInputs.cache
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\obj\Debug\net8.0\PMSBackend.Domain.sourcelink.json
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\obj\Debug\net8.0\PMSBackend.Domain.dll
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\obj\Debug\net8.0\refint\PMSBackend.Domain.dll
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\obj\Debug\net8.0\PMSBackend.Domain.pdb
+D:\Git\DML\smartrx-new-2025\src\backend\PMSBackend.Domain\obj\Debug\net8.0\ref\PMSBackend.Domain.dll
